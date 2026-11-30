@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="100%" height="100%">
+  <defs>
+    <linearGradient id="proj-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2232" />
+      <stop offset="100%" stop-color="#101724" />
+    </linearGradient>
+    <filter id="proj-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="540" rx="14" fill="url(#proj-bg)" stroke="#202D42" stroke-width="1.5" />
+
+  <!-- Header -->
+  <g transform="translate(45, 35)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#60CDFF" letter-spacing="1.5">STEP 8: LAUNCH YOUR FIRST PROJECT ON WINDOWS 11</text>
+    <text x="0" y="52" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      From Project Creation to Live Browser Preview
+    </text>
+    <line x1="0" y1="72" x2="910" y2="72" stroke="#26354D" stroke-width="1" />
+  </g>
+
+  <!-- 4 Step Flow Grid -->
+  <g transform="translate(45, 125)">
+    <!-- Stage 1 -->
+    <g filter="url(#proj-shadow)">
+      <rect width="210" height="360" rx="10" fill="url(#card-grad)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#60CDFF" />
+      <circle cx="36" cy="36" r="16" fill="#15243B" stroke="#60CDFF" stroke-width="1.5" />
+      <text x="36" y="42" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="700" fill="#60CDFF">01</text>
+      
+      <text x="62" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#8C9BB0">CREATE FOLDER</text>
+      <text x="20" y="80" font-family="'Fraunces', Georgia, serif" font-size="17" font-weight="700" fill="#FAF9F5">Project Directory</text>
+      <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" fill="#9FB2C8">
+        Create an isolated folder for your application.
+      </text>
+
+      <rect x="15" y="160" width="180" height="80" rx="6" fill="#0C121C" />
+      <text x="25" y="185" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60CDFF">mkdir my-project</text>
+      <text x="25" y="210" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60CDFF">cd my-project</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(233, 0)" filter="url(#proj-shadow)">
+      <rect width="210" height="360" rx="10" fill="url(#card-grad)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#34D399" />
+      <circle cx="36" cy="36" r="16" fill="#142B20" stroke="#34D399" stroke-width="1.5" />
+      <text x="36" y="42" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="700" fill="#34D399">02</text>
+      
+      <text x="62" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#8C9BB0">LAUNCH CLI</text>
+      <text x="20" y="80" font-family="'Fraunces', Georgia, serif" font-size="17" font-weight="700" fill="#FAF9F5">Start Session</text>
+      <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" fill="#9FB2C8">
+        Run Claude Code directly inside your project directory.
+      </text>
+
+      <rect x="15" y="160" width="180" height="80" rx="6" fill="#0C121C" />
+      <text x="25" y="185" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34D399">claude</text>
+      <text x="25" y="210" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#788599">Opens interactive terminal prompt</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(466, 0)" filter="url(#proj-shadow)">
+      <rect width="210" height="360" rx="10" fill="url(#card-grad)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#E07A5F" />
+      <circle cx="36" cy="36" r="16" fill="#2E1C18" stroke="#E07A5F" stroke-width="1.5" />
+      <text x="36" y="42" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="700" fill="#E07A5F">03</text>
+      
+      <text x="62" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#8C9BB0">INSTRUCT</text>
+      <text x="20" y="80" font-family="'Fraunces', Georgia, serif" font-size="17" font-weight="700" fill="#FAF9F5">Prompt Claude</text>
+      <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" fill="#9FB2C8">
+        Ask Claude to build your portfolio website structure.
+      </text>
+
+      <rect x="15" y="160" width="180" height="80" rx="6" fill="#0C121C" />
+      <text x="25" y="185" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#E07A5F">&gt; Build a portfolio</text>
+      <text x="25" y="205" font-family="'JetBrains Mono', monospace" font-size="10" fill="#D1CECA">Creates index.html,</text>
+      <text x="25" y="223" font-family="'JetBrains Mono', monospace" font-size="10" fill="#D1CECA">styles.css &amp; app.js</text>
+    </g>
+
+    <!-- Stage 4 -->
+    <g transform="translate(700, 0)" filter="url(#proj-shadow)">
+      <rect width="210" height="360" rx="10" fill="url(#card-grad)" stroke="#0078D4" stroke-width="1.5" />
+      <rect width="210" height="5" rx="2" fill="#60CDFF" />
+      <circle cx="36" cy="36" r="16" fill="#15243B" stroke="#60CDFF" stroke-width="1.5" />
+      <text x="36" y="42" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="700" fill="#60CDFF">04</text>
+      
+      <text x="62" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#8C9BB0">PREVIEW</text>
+      <text x="20" y="80" font-family="'Fraunces', Georgia, serif" font-size="17" font-weight="700" fill="#FAF9F5">Test in Browser</text>
+      <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" fill="#9FB2C8">
+        Run local preview and view live in Edge or Chrome.
+      </text>
+
+      <rect x="15" y="160" width="180" height="80" rx="6" fill="#0C121C" />
+      <text x="25" y="185" font-family="'JetBrains Mono', monospace" font-size="10" fill="#60CDFF">python -m http.server</text>
+      <text x="25" y="215" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#34D399">http://localhost:8000</text>
+    </g>
+  </g>
+</svg>

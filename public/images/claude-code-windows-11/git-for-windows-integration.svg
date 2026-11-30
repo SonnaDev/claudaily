@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="git-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2232" />
+      <stop offset="100%" stop-color="#101724" />
+    </linearGradient>
+    <filter id="git-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="480" rx="14" fill="url(#git-bg)" stroke="#202D42" stroke-width="1.5" />
+
+  <!-- Header -->
+  <g transform="translate(45, 35)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#60CDFF" letter-spacing="1.5">STEP 7: WHY GIT FOR WINDOWS IS RECOMMENDED</text>
+    <text x="0" y="52" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      PowerShell Fallback vs. Git Bash Tool Integration
+    </text>
+    <line x1="0" y1="72" x2="910" y2="72" stroke="#26354D" stroke-width="1" />
+  </g>
+
+  <!-- Two comparison cards -->
+  <g transform="translate(45, 125)">
+    <!-- Left Card: Without Git (PowerShell Only) -->
+    <g filter="url(#git-shadow)">
+      <rect width="440" height="310" rx="12" fill="url(#card-grad)" stroke="#2C3D57" stroke-width="1.2" />
+      <rect width="440" height="5" rx="2" fill="#F59E0B" />
+      
+      <!-- Badge -->
+      <rect x="24" y="24" width="165" height="26" rx="13" fill="#2E2415" stroke="#664D1A" stroke-width="1" />
+      <text x="106" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" font-weight="700" fill="#FBBF24">DEFAULT FALLBACK</text>
+
+      <text x="24" y="80" font-family="'Fraunces', Georgia, serif" font-size="20" font-weight="700" fill="#FAF9F5">PowerShell Shell Tool</text>
+      <text x="24" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#9FB2C8" line-height="1.5">
+        <tspan x="24" dy="0">If Git for Windows is not installed,</tspan>
+        <tspan x="24" dy="20">Claude Code defaults to native PowerShell.</tspan>
+      </text>
+
+      <!-- Characteristics -->
+      <g transform="translate(24, 160)" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#D1CECA">
+        <circle cx="6" cy="6" r="3" fill="#F59E0B" />
+        <text x="18" y="10">Works fine for basic directory commands</text>
+
+        <circle cx="6" cy="32" r="3" fill="#EF4444" />
+        <text x="18" y="36">Unix shell scripts (.sh) cannot be executed</text>
+
+        <circle cx="6" cy="58" r="3" fill="#EF4444" />
+        <text x="18" y="62">Bash pipe chains (&amp;&amp;, |, grep) behave differently</text>
+
+        <circle cx="6" cy="84" r="3" fill="#F59E0B" />
+        <text x="18" y="88">Requires Windows-specific prompt adjustments</text>
+      </g>
+    </g>
+
+    <!-- Right Card: With Git for Windows (Recommended) -->
+    <g transform="translate(470, 0)" filter="url(#git-shadow)">
+      <rect width="440" height="310" rx="12" fill="url(#card-grad)" stroke="#0078D4" stroke-width="1.5" />
+      <rect width="440" height="5" rx="2" fill="#34D399" />
+      
+      <!-- Badge -->
+      <rect x="24" y="24" width="180" height="26" rx="13" fill="#142B20" stroke="#1D6643" stroke-width="1" />
+      <text x="114" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" font-weight="700" fill="#34D399">RECOMMENDED SETUP</text>
+
+      <text x="24" y="80" font-family="'Fraunces', Georgia, serif" font-size="20" font-weight="700" fill="#FAF9F5">Git Bash Shell Tool</text>
+      <text x="24" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#9FB2C8" line-height="1.5">
+        <tspan x="24" dy="0">Installs Git version control and embeds</tspan>
+        <tspan x="24" dy="20">a standard Unix Bash environment on Windows.</tspan>
+      </text>
+
+      <!-- Characteristics -->
+      <g transform="translate(24, 160)" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#D1CECA">
+        <circle cx="6" cy="6" r="3" fill="#34D399" />
+        <text x="18" y="10">Claude Code auto-detects and uses Git Bash</text>
+
+        <circle cx="6" cy="32" r="3" fill="#34D399" />
+        <text x="18" y="36">Runs cross-platform npm &amp; python scripts seamlessly</text>
+
+        <circle cx="6" cy="58" r="3" fill="#34D399" />
+        <text x="18" y="62">Enables Git branch tracking and diff reviews</text>
+
+        <circle cx="6" cy="84" r="3" fill="#34D399" />
+        <text x="18" y="88">100% compatible with Linux/macOS tutorials</text>
+      </g>
+    </g>
+  </g>
+</svg>

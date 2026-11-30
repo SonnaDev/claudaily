@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="100%" height="100%">
+  <defs>
+    <linearGradient id="flow-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2232" />
+      <stop offset="100%" stop-color="#101724" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="540" rx="14" fill="url(#flow-bg)" stroke="#202D42" stroke-width="1.5" />
+
+  <!-- Header -->
+  <g transform="translate(45, 35)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#60CDFF" letter-spacing="1.5">STEP 3 &amp; 4: POWERSHELL NATIVE INSTALLATION</text>
+    <text x="0" y="52" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      How the PowerShell Installer Works Under the Hood
+    </text>
+    <line x1="0" y1="72" x2="910" y2="72" stroke="#26354D" stroke-width="1" />
+  </g>
+
+  <!-- Big Command Banner -->
+  <g transform="translate(45, 125)">
+    <rect width="910" height="74" rx="10" fill="#0D131C" stroke="#0078D4" stroke-width="1.5" />
+    <text x="24" y="44" font-family="'JetBrains Mono', monospace" font-size="19" font-weight="700" fill="#FFFFFF">
+      <tspan fill="#60CDFF">irm</tspan> <tspan fill="#E07A5F">https://claude.ai/install.ps1</tspan> <tspan fill="#A8A49C">|</tspan> <tspan fill="#34D399">iex</tspan>
+    </text>
+  </g>
+
+  <!-- 3 Command Component Cards -->
+  <g transform="translate(45, 220)">
+    <!-- Card 1: irm -->
+    <g filter="url(#card-shadow)">
+      <rect width="285" height="260" rx="12" fill="url(#card-grad)" stroke="#263854" stroke-width="1.2" />
+      <rect width="285" height="5" rx="2" fill="#60CDFF" />
+      <rect x="20" y="22" width="70" height="26" rx="6" fill="#15243B" />
+      <text x="55" y="39" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#60CDFF">irm</text>
+      
+      <text x="20" y="76" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Invoke-RestMethod</text>
+      <text x="20" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#9FB2C8" line-height="1.5">
+        <tspan x="20" dy="0">PowerShell built-in cmdlet that</tspan>
+        <tspan x="20" dy="20">sends an HTTPS request to</tspan>
+        <tspan x="20" dy="20">Anthropic's download server</tspan>
+        <tspan x="20" dy="20">and retrieves the raw script.</tspan>
+      </text>
+
+      <g transform="translate(20, 195)">
+        <rect width="245" height="42" rx="6" fill="#0C121C" />
+        <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60CDFF">No curl or wget needed</text>
+      </g>
+    </g>
+
+    <!-- Card 2: URL -->
+    <g transform="translate(312, 0)" filter="url(#card-shadow)">
+      <rect width="285" height="260" rx="12" fill="url(#card-grad)" stroke="#B84A33" stroke-width="1.2" />
+      <rect width="285" height="5" rx="2" fill="#E07A5F" />
+      <rect x="20" y="22" width="90" height="26" rx="6" fill="#2E1C18" />
+      <text x="65" y="39" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E07A5F">install.ps1</text>
+      
+      <text x="20" y="76" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Anthropic Script</text>
+      <text x="20" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#9FB2C8" line-height="1.5">
+        <tspan x="20" dy="0">Official signed Windows setup</tspan>
+        <tspan x="20" dy="20">script that detects architecture,</tspan>
+        <tspan x="20" dy="20">downloads the latest binary,</tspan>
+        <tspan x="20" dy="20">and places it in user storage.</tspan>
+      </text>
+
+      <g transform="translate(20, 195)">
+        <rect width="245" height="42" rx="6" fill="#0C121C" />
+        <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#E07A5F">Extracts to %LOCALAPPDATA%</text>
+      </g>
+    </g>
+
+    <!-- Card 3: iex -->
+    <g transform="translate(625, 0)" filter="url(#card-shadow)">
+      <rect width="285" height="260" rx="12" fill="url(#card-grad)" stroke="#263854" stroke-width="1.2" />
+      <rect width="285" height="5" rx="2" fill="#34D399" />
+      <rect x="20" y="22" width="70" height="26" rx="6" fill="#152B20" />
+      <text x="55" y="39" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#34D399">iex</text>
+      
+      <text x="20" y="76" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Invoke-Expression</text>
+      <text x="20" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#9FB2C8" line-height="1.5">
+        <tspan x="20" dy="0">Executes the downloaded</tspan>
+        <tspan x="20" dy="20">installer code, configures user</tspan>
+        <tspan x="20" dy="20">PATH, and registers automatic</tspan>
+        <tspan x="20" dy="20">background updates.</tspan>
+      </text>
+
+      <g transform="translate(20, 195)">
+        <rect width="245" height="42" rx="6" fill="#0C121C" />
+        <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34D399">Auto-updates in background</text>
+      </g>
+    </g>
+  </g>
+</svg>
