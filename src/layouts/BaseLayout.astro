@@ -41,23 +41,58 @@ const fullCanonicalURL = new URL(canonicalURL, Astro.site || 'https://www.clauda
 const socialImageURL = new URL(image, Astro.site || 'https://www.claudaily.com').href;
 
 // JSON-LD structured data
+const isTutorial = Astro.url.pathname.includes('/tutorials');
+const categoryName = isTutorial ? 'Tutorials' : 'News';
+const categoryPath = isTutorial ? '/tutorials' : '/news';
+
 const jsonLd = type === 'article'
   ? {
       '@context': 'https://schema.org',
-      '@type': 'Article',
-      headline: title,
-      description: description,
-      datePublished: articleDate,
-      dateModified: articleUpdated || articleDate,
-      url: fullCanonicalURL,
-      publisher: {
-        '@type': 'Organization',
-        name: 'Claudaily',
-        logo: {
-          '@type': 'ImageObject',
-          url: new URL('/favicon.svg', Astro.site || 'https://www.claudaily.com').href,
+      '@graph': [
+        {
+          '@type': 'Article',
+          headline: title,
+          description: description,
+          image: socialImageURL,
+          datePublished: articleDate,
+          dateModified: articleUpdated || articleDate,
+          mainEntityOfPage: {
+            '@type': 'WebPage',
+            '@id': fullCanonicalURL,
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: 'Claudaily',
+            logo: {
+              '@type': 'ImageObject',
+              url: new URL('/favicon.svg', Astro.site || 'https://www.claudaily.com').href,
+            },
+          },
         },
-      },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: new URL('/', Astro.site || 'https://www.claudaily.com').href,
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: categoryName,
+              item: new URL(categoryPath, Astro.site || 'https://www.claudaily.com').href,
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: title,
+              item: fullCanonicalURL,
+            },
+          ],
+        },
+      ],
     }
   : {
       '@context': 'https://schema.org',

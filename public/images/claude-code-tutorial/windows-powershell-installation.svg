@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ps-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F141C" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <filter id="shadow-drop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1000" height="580" fill="#141312" />
+
+  <!-- Terminal Window Container -->
+  <g transform="translate(40, 30)" filter="url(#shadow-drop)">
+    <!-- Terminal Outer Frame -->
+    <rect width="920" height="520" rx="12" fill="url(#ps-bg)" stroke="#2C3545" stroke-width="1.5" />
+
+    <!-- Windows Terminal Titlebar -->
+    <path d="M 0 12 C 0 5.37 5.37 0 12 0 L 908 0 C 914.63 0 920 5.37 920 12 L 920 40 L 0 40 Z" fill="#171F2C" />
+    
+    <!-- Active Tab -->
+    <g transform="translate(16, 8)">
+      <path d="M 0 6 C 0 2.68 2.68 0 6 0 L 190 0 C 193.32 0 196 2.68 196 6 L 196 32 L 0 32 Z" fill="#0F141C" />
+      <!-- PowerShell icon badge -->
+      <rect x="12" y="7" width="18" height="18" rx="3" fill="#012456" stroke="#1D5399" stroke-width="1" />
+      <text x="21" y="20" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#4B9CD3">&gt;_</text>
+      <text x="38" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500" fill="#EDEBE6">Windows PowerShell</text>
+      <!-- Close tab x -->
+      <text x="180" y="19" font-family="sans-serif" font-size="12" fill="#788599">&times;</text>
+    </g>
+
+    <!-- Window Action Buttons (Minimize, Maximize, Close) -->
+    <g transform="translate(830, 14)">
+      <!-- Minimize -->
+      <line x1="0" y1="8" x2="12" y2="8" stroke="#8A99AD" stroke-width="1.2" />
+      <!-- Maximize -->
+      <rect x="28" y="2" width="10" height="10" fill="none" stroke="#8A99AD" stroke-width="1.2" />
+      <!-- Close -->
+      <line x1="56" y1="2" x2="66" y2="12" stroke="#8A99AD" stroke-width="1.2" />
+      <line x1="66" y1="2" x2="56" y2="12" stroke="#8A99AD" stroke-width="1.2" />
+    </g>
+
+    <!-- Terminal Inner Buffer -->
+    <g transform="translate(28, 65)" font-family="'JetBrains Mono', monospace" font-size="13.5" line-height="1.6">
+      <text x="0" y="20" fill="#6B7C96">Windows PowerShell</text>
+      <text x="0" y="42" fill="#6B7C96">Copyright (C) Microsoft Corporation. All rights reserved.</text>
+      <text x="0" y="64" fill="#6B7C96">Install the latest PowerShell for new features: https://aka.ms/PSWindows</text>
+
+      <!-- Command 1: Native Installation -->
+      <g transform="translate(0, 100)">
+        <text x="0" y="20" fill="#EDEBE6">
+          <tspan fill="#4B9CD3">PS C:\Users\Developer&gt;</tspan> <tspan fill="#FBBF24" font-weight="700">irm https://claude.ai/install.ps1 | iex</tspan>
+        </text>
+
+        <!-- Installer output -->
+        <text x="0" y="48" fill="#38BDF8">ℹ Fetching latest Claude Code Windows release...</text>
+        <text x="0" y="70" fill="#94A3B8">✔ Downloaded claude-v0.2.x-windows-x64.zip [34.2 MB / 34.2 MB]</text>
+        <text x="0" y="92" fill="#94A3B8">✔ Extracting binary to C:\Users\Developer\AppData\Local\Programs\Claude</text>
+        <text x="0" y="114" fill="#94A3B8">✔ Added directory to user PATH environment variable</text>
+        <text x="0" y="138" fill="#34D399" font-weight="700">✔ Claude Code installation succeeded!</text>
+      </g>
+
+      <!-- Command 2: Version Check -->
+      <g transform="translate(0, 270)">
+        <text x="0" y="20" fill="#EDEBE6">
+          <tspan fill="#4B9CD3">PS C:\Users\Developer&gt;</tspan> <tspan fill="#FBBF24">claude --version</tspan>
+        </text>
+        <text x="0" y="46" fill="#34D399">claude-code version 0.2.14 (Anthropic Agentic CLI)</text>
+      </g>
+
+      <!-- Command 3: Launch & Auth -->
+      <g transform="translate(0, 345)">
+        <text x="0" y="20" fill="#EDEBE6">
+          <tspan fill="#4B9CD3">PS C:\Users\Developer&gt;</tspan> <tspan fill="#FBBF24">claude</tspan>
+        </text>
+        <text x="0" y="46" fill="#E07A5F">Welcome to Claude Code! Let's get your workstation connected.</text>
+        <text x="0" y="68" fill="#94A3B8">Opening default browser to complete authentication with your Anthropic account...</text>
+        <text x="0" y="90" fill="#38BDF8">✔ Authentication successful. Ready to code in C:\Users\Developer <tspan fill="#FBBF24">_</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

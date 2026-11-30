@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%">
+  <defs>
+    <linearGradient id="proj-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#181716" />
+      <stop offset="100%" stop-color="#11100F" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242220" />
+      <stop offset="100%" stop-color="#1C1B19" />
+    </linearGradient>
+    <filter id="shadow-md" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1000" height="580" fill="#121110" />
+
+  <!-- Section Header -->
+  <g transform="translate(40, 30)">
+    <rect x="0" y="0" width="220" height="28" rx="14" fill="#24211E" stroke="#3D352E" stroke-width="1" />
+    <circle cx="14" cy="14" r="4" fill="#E07A5F" />
+    <text x="26" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" font-weight="700" fill="#EDEBE6" letter-spacing="1">PROJECT WORKFLOW</text>
+    
+    <text x="0" y="60" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      Building Your First AI Project with Claude Code
+    </text>
+    <line x1="0" y1="80" x2="920" y2="80" stroke="#2B2825" stroke-width="1" />
+  </g>
+
+  <!-- Left: Interactive Terminal Execution -->
+  <g transform="translate(40, 130)" filter="url(#shadow-md)">
+    <rect width="550" height="410" rx="12" fill="url(#card-grad)" stroke="#383430" stroke-width="1.2" />
+    
+    <!-- Titlebar -->
+    <rect width="550" height="34" rx="12" fill="#1A1918" />
+    <rect y="30" width="550" height="4" fill="#1A1918" />
+    <circle cx="18" cy="17" r="5" fill="#EF4444" />
+    <circle cx="34" cy="17" r="5" fill="#F59E0B" />
+    <circle cx="50" cy="17" r="5" fill="#10B981" />
+    <text x="275" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#8C877F">claude — ~/portfolio-project</text>
+
+    <!-- Terminal Content -->
+    <g transform="translate(20, 52)" font-family="'JetBrains Mono', monospace" font-size="12.5" line-height="1.5">
+      <!-- User Input -->
+      <text x="0" y="18" fill="#34D399">&gt; Scaffold a modern portfolio site with dark mode</text>
+      <text x="0" y="38" fill="#34D399">  and responsive project cards. Keep it dependency-free.</text>
+
+      <!-- Claude Agent Analysis -->
+      <g transform="translate(0, 60)">
+        <text x="0" y="16" fill="#818CF8">● Analyzing prompt &amp; project context...</text>
+        <text x="0" y="36" fill="#A8A49C">  Creating starter architecture and memory guidelines:</text>
+
+        <!-- Command Box -->
+        <rect y="48" width="510" height="135" rx="6" fill="#121110" stroke="#2B2825" stroke-width="1" />
+        <text x="14" y="72" fill="#E07A5F">1. Initializing project memory: CLAUDE.md</text>
+        <text x="14" y="94" fill="#34D399">+ Writing index.html (semantic markup, SEO meta)</text>
+        <text x="14" y="116" fill="#34D399">+ Writing styles.css (custom properties &amp; grid)</text>
+        <text x="14" y="138" fill="#34D399">+ Writing app.js (localStorage theme toggle)</text>
+        <text x="14" y="162" fill="#60A5FA">✔ Created 4 files in ~/portfolio-project</text>
+      </g>
+
+      <!-- Testing & Verification -->
+      <g transform="translate(0, 260)">
+        <text x="0" y="16" fill="#FBBF24">⚡ Claude Code Action: Testing preview build</text>
+        <text x="0" y="36" fill="#A8A49C">$ npx serve . --listen 3000</text>
+        <text x="0" y="56" fill="#34D399">✔ HTTP Server running locally at http://localhost:3000</text>
+        <text x="0" y="78" fill="#EDEBE6">All files validated. Ready to inspect in browser! <tspan fill="#E07A5F">_</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: Project Structure & Memory Card -->
+  <g transform="translate(615, 130)" filter="url(#shadow-md)">
+    <rect width="345" height="410" rx="12" fill="url(#card-grad)" stroke="#383430" stroke-width="1.2" />
+    
+    <!-- Header -->
+    <rect width="345" height="34" rx="12" fill="#1A1918" />
+    <rect y="30" width="345" height="4" fill="#1A1918" />
+    <text x="16" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#EDEBE6">PROJECT ARCHITECTURE</text>
+
+    <!-- File Tree -->
+    <g transform="translate(20, 56)" font-family="'JetBrains Mono', monospace" font-size="12.5">
+      <text x="0" y="18" fill="#FAF9F5" font-weight="700">📁 portfolio-project/</text>
+      
+      <text x="16" y="42" fill="#E07A5F">├── 📄 CLAUDE.md</text>
+      <text x="46" y="62" fill="#78736B" font-size="11">(Agent memory &amp; rules)</text>
+
+      <text x="16" y="88" fill="#FAF9F5">├── 📄 index.html</text>
+      <text x="46" y="108" fill="#78736B" font-size="11">(Hero, skills, portfolio)</text>
+
+      <text x="16" y="134" fill="#FAF9F5">├── 📄 styles.css</text>
+      <text x="46" y="154" fill="#78736B" font-size="11">(Responsive grid &amp; dark mode)</text>
+
+      <text x="16" y="180" fill="#FAF9F5">└── 📄 app.js</text>
+      <text x="46" y="200" fill="#78736B" font-size="11">(Interactive theme toggle)</text>
+    </g>
+
+    <!-- CLAUDE.md Spotlight Card -->
+    <g transform="translate(16, 280)">
+      <rect width="313" height="110" rx="8" fill="#151413" stroke="#B84A33" stroke-width="1" />
+      <text x="14" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" font-weight="700" fill="#E07A5F">PRO TIP: THE CLAUDE.MD ADVANTAGE</text>
+      <text x="14" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" fill="#D1CECA">
+        <tspan x="14" dy="0">CLAUDE.md acts as persistent</tspan>
+        <tspan x="14" dy="18">memory. Claude automatically reads</tspan>
+        <tspan x="14" dy="18">it at session start to remember</tspan>
+        <tspan x="14" dy="18">style guides and commands!</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

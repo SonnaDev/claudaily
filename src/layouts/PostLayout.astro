@@ -11,7 +11,9 @@ interface Props {
     body: string;
     data: {
       title: string;
+      seoTitle?: string;
       description: string;
+      image?: string;
       date: Date;
       updated?: Date;
       category: 'news' | 'tutorial';
@@ -27,7 +29,7 @@ interface Props {
 }
 
 const { post, headings, relatedPosts } = Astro.props;
-const { title, description, date, updated, category, tags = [], difficulty, estimatedTime, prerequisites, sources } = post.data;
+const { title, seoTitle, description, image, date, updated, category, tags = [], difficulty, estimatedTime, prerequisites, sources } = post.data;
 
 const readingTime = calculateReadingTime(post.body || '');
 
@@ -39,8 +41,9 @@ const difficultyBadgeColors = {
 ---
 
 <BaseLayout
-  title={title}
+  title={seoTitle || title}
   description={description}
+  image={image}
   type="article"
   articleDate={date.toISOString()}
   articleUpdated={updated ? updated.toISOString() : undefined}
