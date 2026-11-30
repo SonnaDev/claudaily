@@ -163,6 +163,37 @@ html.dark .prose hr {
   border-top-color: #35322F;
 }
 
+.prose img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #E2DDD5;
+  margin: 2rem auto;
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.06);
+}
+
+html.dark .prose img {
+  border-color: #35322F;
+  box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.4);
+}
+
+.prose figure {
+  margin: 2.25rem 0;
+}
+
+.prose figcaption {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #5F5C56;
+  margin-top: 0.75rem;
+  font-style: italic;
+}
+
+html.dark .prose figcaption {
+  color: #A8A49C;
+}
+
 /* Code block wrapper with copy button */
 .code-block-wrapper {
   position: relative;
