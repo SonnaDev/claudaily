@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1817" />
+      <stop offset="100%" stop-color="#100F0E" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)" />
+
+  <!-- Header -->
+  <g transform="translate(68, 56)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#E07A5F" letter-spacing="1.8">PROJECT MEMORY ARCHITECTURE</text>
+    <text x="0" y="40" font-family="'Fraunces', Georgia, serif" font-size="34" font-weight="800" fill="#FAF9F5">Where CLAUDE.md Lives in a Software Project</text>
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="16" fill="#A8A49C">How user-level, project-root, and directory-level instruction files organize context</text>
+  </g>
+
+  <!-- Left Card: Directory Tree -->
+  <g transform="translate(68, 165)" filter="url(#card-shadow)">
+    <rect width="560" height="490" rx="14" fill="#1F1D1B" stroke="#35312D" stroke-width="1.5" />
+    <rect width="560" height="42" rx="14" fill="#272421" />
+    <rect y="32" width="560" height="10" fill="#272421" />
+    <circle cx="22" cy="21" r="5" fill="#EF4444" />
+    <circle cx="40" cy="21" r="5" fill="#F59E0B" />
+    <circle cx="58" cy="21" r="5" fill="#10B981" />
+    <text x="86" y="25" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="#EDEBE6">my-project/ — Directory Hierarchy</text>
+
+    <!-- Tree Lines & Items -->
+    <g transform="translate(32, 78)" font-family="'JetBrains Mono', monospace" font-size="15">
+      <!-- Root -->
+      <text x="0" y="0" fill="#FAF9F5" font-weight="700">📁 my-project/</text>
+
+      <!-- Vertical guide -->
+      <line x1="12" y1="14" x2="12" y2="365" stroke="#443F3A" stroke-width="1.5" />
+
+      <!-- CLAUDE.md -->
+      <line x1="12" y1="42" x2="36" y2="42" stroke="#E07A5F" stroke-width="2" />
+      <rect x="42" y="20" width="448" height="44" rx="8" fill="#2C201B" stroke="#E07A5F" stroke-width="1.4" />
+      <text x="58" y="47" fill="#E07A5F" font-weight="700">CLAUDE.md</text>
+      <text x="200" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#EDEBE6">Project-wide architecture &amp; commands</text>
+
+      <!-- src/ -->
+      <line x1="12" y1="100" x2="36" y2="100" stroke="#443F3A" stroke-width="1.5" />
+      <text x="46" y="105" fill="#60A5FA" font-weight="700">📁 src/</text>
+
+      <!-- Nested guide under src/ -->
+      <line x1="56" y1="118" x2="56" y2="304" stroke="#443F3A" stroke-width="1.5" />
+
+      <!-- components/ -->
+      <line x1="56" y1="152" x2="80" y2="152" stroke="#443F3A" stroke-width="1.5" />
+      <rect x="86" y="128" width="404" height="44" rx="8" fill="#181715" stroke="#332F2B" stroke-width="1" />
+      <text x="102" y="155" fill="#34D399" font-weight="600">📁 components/</text>
+      <text x="236" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#A8A49C">Reusable UI &amp; optional CLAUDE.md</text>
+
+      <!-- services/ -->
+      <line x1="56" y1="214" x2="80" y2="214" stroke="#443F3A" stroke-width="1.5" />
+      <rect x="86" y="190" width="404" height="44" rx="8" fill="#181715" stroke="#332F2B" stroke-width="1" />
+      <text x="102" y="217" fill="#34D399" font-weight="600">📁 services/</text>
+      <text x="236" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#A8A49C">API modules &amp; service rules</text>
+
+      <!-- hooks & pages -->
+      <line x1="56" y1="274" x2="80" y2="274" stroke="#443F3A" stroke-width="1.5" />
+      <text x="90" y="279" fill="#9B968E">📁 hooks/  📁 pages/  📁 types/</text>
+
+      <!-- package.json -->
+      <line x1="12" y1="365" x2="36" y2="365" stroke="#443F3A" stroke-width="1.5" />
+      <rect x="42" y="342" width="448" height="44" rx="8" fill="#181715" stroke="#332F2B" stroke-width="1" />
+      <text x="58" y="369" fill="#FBBF24" font-weight="600">package.json</text>
+      <text x="200" y="369" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13" fill="#A8A49C">Verified scripts &amp; dependencies</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Three Scope Layers -->
+  <g transform="translate(668, 165)">
+    <!-- Scope 1 -->
+    <g filter="url(#card-shadow)">
+      <rect width="544" height="146" rx="14" fill="#1F1D1B" stroke="#35312D" stroke-width="1.5" />
+      <rect width="6" height="146" rx="3" fill="#60A5FA" />
+      <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.2">1. USER SCOPE (GLOBAL)</text>
+      <text x="28" y="66" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="#FAF9F5">~/.claude/CLAUDE.md</text>
+      <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="14" fill="#A8A49C">
+        <tspan x="28" dy="0">Personal coding style, TypeScript defaults, and workflow</tspan>
+        <tspan x="28" dy="22">preferences applied across every repository on your machine.</tspan>
+      </text>
+    </g>
+
+    <!-- Scope 2 -->
+    <g transform="translate(0, 172)" filter="url(#card-shadow)">
+      <rect width="544" height="146" rx="14" fill="#251F1C" stroke="#E07A5F" stroke-width="1.5" />
+      <rect width="6" height="146" rx="3" fill="#E07A5F" />
+      <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#E07A5F" letter-spacing="1.2">2. PROJECT SCOPE (SHARED IN GIT)</text>
+      <text x="28" y="66" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="#FAF9F5">./CLAUDE.md</text>
+      <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="14" fill="#EDEBE6">
+        <tspan x="28" dy="0">Team-shared stack, architecture, scripts, and constraints.</tspan>
+        <tspan x="28" dy="22">Loaded automatically at session startup (&lt; 200 lines ideal).</tspan>
+      </text>
+    </g>
+
+    <!-- Scope 3 -->
+    <g transform="translate(0, 344)" filter="url(#card-shadow)">
+      <rect width="544" height="146" rx="14" fill="#1F1D1B" stroke="#35312D" stroke-width="1.5" />
+      <rect width="6" height="146" rx="3" fill="#34D399" />
+      <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.2">3. DIRECTORY &amp; MODULAR SCOPES</text>
+      <text x="28" y="66" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="#FAF9F5">src/components/CLAUDE.md  •  .claude/rules/</text>
+      <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="14" fill="#A8A49C">
+        <tspan x="28" dy="0">Loaded on demand when Claude reads or edits files inside</tspan>
+        <tspan x="28" dy="22">matching directories or glob patterns.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

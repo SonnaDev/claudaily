@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191716" />
+      <stop offset="55%" stop-color="#131211" />
+      <stop offset="100%" stop-color="#0D0C0B" />
+    </linearGradient>
+    <linearGradient id="editor-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23211F" />
+      <stop offset="100%" stop-color="#181715" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E07A5F" />
+      <stop offset="100%" stop-color="#B84A33" />
+    </linearGradient>
+    <filter id="shadow-xl" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity="0.65" />
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="65" />
+    </filter>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3A3530" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="720" fill="url(#bg-grad)" />
+  <rect width="1280" height="720" fill="url(#dots)" />
+
+  <!-- Ambient Terracotta Glow -->
+  <circle cx="220" cy="180" r="190" fill="#B84A33" opacity="0.16" filter="url(#glow)" />
+  <circle cx="1060" cy="540" r="220" fill="#E07A5F" opacity="0.12" filter="url(#glow)" />
+
+  <!-- Left Editorial Column -->
+  <g transform="translate(72, 86)">
+    <!-- Badge -->
+    <rect x="0" y="0" width="290" height="34" rx="17" fill="#25221F" stroke="#3E362F" stroke-width="1.2" />
+    <circle cx="18" cy="17" r="4.5" fill="#E07A5F" />
+    <text x="34" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#EDEBE6" letter-spacing="1.4">CLAUDAILY AI TUTORIALS • 2026</text>
+
+    <!-- Main Title -->
+    <text x="0" y="106" font-family="'Fraunces', Georgia, serif" font-size="48" font-weight="800" fill="#FAF9F5" letter-spacing="-1">
+      CLAUDE.md:
+    </text>
+    <text x="0" y="162" font-family="'Fraunces', Georgia, serif" font-size="42" font-weight="700" fill="#E07A5F" letter-spacing="-0.6">
+      Complete Developer Guide
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="18" fill="#A8A49C">
+      <tspan x="0" dy="0">Persistent project context, memory scopes,</tspan>
+      <tspan x="0" dy="28">and production React &amp; Next.js templates</tspan>
+    </text>
+
+    <!-- Key Topics Pills -->
+    <g transform="translate(0, 292)">
+      <rect x="0" y="0" width="445" height="44" rx="9" fill="#1D1C1A" stroke="#2F2C28" stroke-width="1" />
+      <rect x="0" y="0" width="4" height="44" rx="2" fill="url(#accent-bar)" />
+      <text x="20" y="27" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="500" fill="#EDEBE6">
+        ~/.claude/CLAUDE.md  •  project/CLAUDE.md
+      </text>
+
+      <rect x="0" y="58" width="445" height="44" rx="9" fill="#1D1C1A" stroke="#2F2C28" stroke-width="1" />
+      <rect x="0" y="58" width="4" height="44" rx="2" fill="#34D399" />
+      <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="500" fill="#EDEBE6">
+        React + TypeScript + Vite &amp; Tailwind configuration
+      </text>
+
+      <rect x="0" y="116" width="445" height="44" rx="9" fill="#1D1C1A" stroke="#2F2C28" stroke-width="1" />
+      <rect x="0" y="116" width="4" height="44" rx="2" fill="#60A5FA" />
+      <text x="20" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="500" fill="#EDEBE6">
+        Next.js App Router, Server Components &amp; .claude/rules/
+      </text>
+    </g>
+
+    <text x="0" y="530" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" font-weight="600" fill="#7C776F" letter-spacing="1.2">
+      CLAUDAILY.COM  •  CLAUDE CODE BEST PRACTICES
+    </text>
+  </g>
+
+  <!-- Right Column: Modern Code Editor + Claude Code Terminal Split -->
+  <g transform="translate(565, 62)" filter="url(#shadow-xl)">
+    <rect width="645" height="596" rx="16" fill="url(#editor-grad)" stroke="#3B3632" stroke-width="1.5" />
+
+    <!-- Top Window Bar -->
+    <rect width="645" height="42" rx="16" fill="#1B1A18" />
+    <rect y="30" width="645" height="12" fill="#1B1A18" />
+    <circle cx="24" cy="21" r="6" fill="#EF4444" />
+    <circle cx="44" cy="21" r="6" fill="#F59E0B" />
+    <circle cx="64" cy="21" r="6" fill="#10B981" />
+
+    <!-- Editor Tabs -->
+    <rect x="108" y="8" width="150" height="34" rx="6" fill="#262320" />
+    <circle cx="126" cy="25" r="4" fill="#E07A5F" />
+    <text x="138" y="29" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#FAF9F5">CLAUDE.md</text>
+    <text x="282" y="29" font-family="'JetBrains Mono', monospace" font-size="12" fill="#7D7870">App.tsx</text>
+    <text x="364" y="29" font-family="'JetBrains Mono', monospace" font-size="12" fill="#7D7870">package.json</text>
+
+    <!-- Left Explorer Sidebar inside Editor -->
+    <rect x="0" y="42" width="165" height="554" fill="#171614" />
+    <line x1="165" y1="42" x2="165" y2="596" stroke="#2D2A26" stroke-width="1" />
+    <text x="16" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#7C776F" letter-spacing="1.2">EXPLORER</text>
+
+    <g transform="translate(16, 92)" font-family="'JetBrains Mono', monospace" font-size="12">
+      <text x="0" y="0" fill="#A8A49C">▾ my-app/</text>
+      <rect x="-8" y="10" width="149" height="24" rx="4" fill="#2E221D" />
+      <text x="12" y="26" fill="#E07A5F" font-weight="700">CLAUDE.md</text>
+      <text x="12" y="52" fill="#9B968E">▸ .claude/</text>
+      <text x="12" y="76" fill="#9B968E">▾ src/</text>
+      <text x="26" y="100" fill="#7D7870">components/</text>
+      <text x="26" y="124" fill="#7D7870">services/</text>
+      <text x="26" y="148" fill="#7D7870">hooks/</text>
+      <text x="12" y="172" fill="#9B968E">package.json</text>
+      <text x="12" y="196" fill="#7D7870">tsconfig.json</text>
+    </g>
+
+    <!-- CLAUDE.md Markdown Content Area -->
+    <g transform="translate(185, 68)" font-family="'JetBrains Mono', monospace" font-size="12.5">
+      <text x="0" y="16" fill="#E07A5F" font-weight="700"># Project Instructions</text>
+      <text x="0" y="44" fill="#60A5FA" font-weight="700">## Technology Stack</text>
+      <text x="0" y="68" fill="#D4D0C8">- React + TypeScript + Vite</text>
+      <text x="0" y="90" fill="#D4D0C8">- Tailwind CSS + Vitest</text>
+
+      <text x="0" y="124" fill="#60A5FA" font-weight="700">## Coding Standards</text>
+      <text x="0" y="148" fill="#D4D0C8">- Functional components only</text>
+      <text x="0" y="170" fill="#D4D0C8">- Strict TypeScript (no any)</text>
+      <text x="0" y="192" fill="#D4D0C8">- Keep files under 200 lines</text>
+
+      <text x="0" y="226" fill="#60A5FA" font-weight="700">## Development Commands</text>
+      <text x="0" y="250" fill="#34D399">npm run dev   <tspan fill="#7D7870"># local server</tspan></text>
+      <text x="0" y="272" fill="#34D399">npm run test  <tspan fill="#7D7870"># run Vitest</tspan></text>
+    </g>
+
+    <!-- Embedded Claude Code Terminal Panel at Bottom Right -->
+    <g transform="translate(180, 376)">
+      <rect width="445" height="200" rx="10" fill="#11100F" stroke="#35302B" stroke-width="1.2" />
+      <rect width="445" height="32" rx="10" fill="#1D1B19" />
+      <rect y="22" width="445" height="10" fill="#1D1B19" />
+      <circle cx="18" cy="16" r="4" fill="#34D399" />
+      <text x="30" y="20" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#EDEBE6">CLAUDE CODE SESSION</text>
+      <text x="358" y="20" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#E07A5F">/init  /memory</text>
+
+      <g transform="translate(16, 54)" font-family="'JetBrains Mono', monospace" font-size="12">
+        <text x="0" y="0" fill="#7D7870">● Loaded CLAUDE.md (project root)</text>
+        <text x="0" y="26" fill="#34D399">&gt; Create a typed UserCard component</text>
+        <text x="0" y="52" fill="#60A5FA">⚡ Applying React + Tailwind rules...</text>
+        <text x="0" y="76" fill="#D4D0C8">+ src/components/UserCard.tsx</text>
+        <text x="0" y="98" fill="#D4D0C8">+ src/components/UserCard.test.tsx</text>
+        <rect x="0" y="114" width="413" height="26" rx="5" fill="#1F2B23" stroke="#2D4A38" stroke-width="1" />
+        <text x="12" y="131" fill="#34D399" font-weight="600">✓ Vitest passed (4/4 tests) • Zero TypeScript errors</text>
+      </g>
+    </g>
+  </g>
+</svg>

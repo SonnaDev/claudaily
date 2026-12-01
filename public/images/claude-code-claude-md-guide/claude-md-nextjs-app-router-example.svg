@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-next" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141416" />
+      <stop offset="100%" stop-color="#0B0B0D" />
+    </linearGradient>
+    <filter id="shadow-next" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg-next)" />
+
+  <!-- Header -->
+  <g transform="translate(68, 54)">
+    <rect x="0" y="-18" width="248" height="28" rx="14" fill="#202024" stroke="#E07A5F" stroke-opacity="0.5" stroke-width="1" />
+    <circle cx="16" cy="-4" r="4" fill="#E07A5F" />
+    <text x="28" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" font-weight="700" fill="#EDEBE6" letter-spacing="1.3">NEXT.JS APP ROUTER + TYPESCRIPT</text>
+    <text x="0" y="42" font-family="'Fraunces', Georgia, serif" font-size="34" font-weight="800" fill="#FAF9F5">Next.js App Router Architecture &amp; CLAUDE.md</text>
+    <text x="0" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="16" fill="#A8A49C">Defining Server/Client boundaries, Metadata SEO, performance, and server security rules</text>
+  </g>
+
+  <!-- Left Card: App Router Boundaries -->
+  <g transform="translate(68, 162)" filter="url(#shadow-next)">
+    <rect width="530" height="492" rx="14" fill="#1A1A1D" stroke="#303036" stroke-width="1.5" />
+    <rect width="530" height="40" rx="14" fill="#232327" />
+    <rect y="30" width="530" height="10" fill="#232327" />
+    <text x="20" y="25" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="#EDEBE6">nextjs-app/ — Server &amp; Client Boundaries</text>
+
+    <!-- Directory Tree -->
+    <g transform="translate(24, 68)" font-family="'JetBrains Mono', monospace" font-size="13">
+      <rect x="-8" y="-16" width="496" height="30" rx="6" fill="#2B1F1B" stroke="#E07A5F" stroke-width="1" />
+      <text x="4" y="4" fill="#E07A5F" font-weight="700">CLAUDE.md</text>
+      <text x="148" y="4" fill="#D4D0C8" font-size="11.5">Root Next.js rules &amp; workflow</text>
+
+      <text x="4" y="36" fill="#60A5FA" font-weight="700">src/app/</text>
+      <text x="26" y="60" fill="#34D399">├── page.tsx         <tspan fill="#8E8E98" font-size="11.5">(Server Component default)</tspan></text>
+      <text x="26" y="84" fill="#34D399">├── layout.tsx       <tspan fill="#8E8E98" font-size="11.5">(Metadata API + SEO)</tspan></text>
+      <text x="26" y="108" fill="#FBBF24">└── api/             <tspan fill="#8E8E98" font-size="11.5">(Server validation &amp; auth)</tspan></text>
+
+      <text x="4" y="138" fill="#60A5FA" font-weight="700">src/components/</text>
+      <text x="26" y="162" fill="#C4B5FD">└── InteractiveForm.tsx  <tspan fill="#8E8E98" font-size="11.5">("use client" only when needed)</tspan></text>
+
+      <text x="4" y="192" fill="#9CA3AF">src/lib/  •  src/hooks/  •  src/types/</text>
+    </g>
+
+    <!-- 3 Key Pillar Cards inside Left Box -->
+    <g transform="translate(24, 294)">
+      <rect x="0" y="0" width="482" height="52" rx="8" fill="#13171C" stroke="#2B3E52" stroke-width="1" />
+      <text x="16" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#60A5FA">SERVER COMPONENTS DEFAULT</text>
+      <text x="16" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#D4D0C8">Minimize client JS; add "use client" only for interactivity.</text>
+
+      <rect x="0" y="64" width="482" height="52" rx="8" fill="#141C18" stroke="#274736" stroke-width="1" />
+      <text x="16" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#34D399">SEO &amp; PERFORMANCE</text>
+      <text x="16" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#D4D0C8">Metadata API, Open Graph, canonical URLs, next/image.</text>
+
+      <rect x="0" y="128" width="482" height="52" rx="8" fill="#211717" stroke="#572B2B" stroke-width="1" />
+      <text x="16" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="700" fill="#F87171">SERVER-SIDE SECURITY</text>
+      <text x="16" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#D4D0C8">Keep secrets on server; validate input &amp; auth server-side.</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Next.js CLAUDE.md + Modular Rules -->
+  <g transform="translate(630, 162)" filter="url(#shadow-next)">
+    <rect width="582" height="492" rx="14" fill="#151518" stroke="#303036" stroke-width="1.5" />
+    <rect width="582" height="40" rx="14" fill="#212126" />
+    <rect y="30" width="582" height="10" fill="#212126" />
+    <circle cx="22" cy="20" r="5" fill="#EF4444" />
+    <circle cx="40" cy="20" r="5" fill="#F59E0B" />
+    <circle cx="58" cy="20" r="5" fill="#10B981" />
+    <text x="86" y="25" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="#E07A5F">CLAUDE.md + .claude/rules/</text>
+
+    <g transform="translate(26, 72)" font-family="'JetBrains Mono', monospace" font-size="12.5">
+      <text x="0" y="0" fill="#E07A5F" font-weight="700"># Next.js Project Instructions</text>
+      <text x="0" y="30" fill="#60A5FA" font-weight="700">## 4. Next.js Guidelines</text>
+      <text x="0" y="52" fill="#D4D0C8">- Follow existing App Router architecture.</text>
+      <text x="0" y="74" fill="#D4D0C8">- Prefer Server Components by default.</text>
+      <text x="0" y="96" fill="#D4D0C8">- Handle loading &amp; error states cleanly.</text>
+
+      <text x="0" y="130" fill="#60A5FA" font-weight="700">## 7. SEO &amp; Security</text>
+      <text x="0" y="152" fill="#D4D0C8">- Use Metadata API &amp; semantic HTML.</text>
+      <text x="0" y="174" fill="#D4D0C8">- Never expose secrets in client bundles.</text>
+      <text x="0" y="196" fill="#D4D0C8">- Enforce authorization on the server.</text>
+
+      <text x="0" y="232" fill="#60A5FA" font-weight="700">## Modular Scaling (.claude/rules/frontend.md)</text>
+      <rect x="0" y="246" width="530" height="154" rx="8" fill="#0E0E10" stroke="#2B2B32" stroke-width="1" />
+      <text x="16" y="270" fill="#7C818A">---</text>
+      <text x="16" y="292" fill="#FBBF24">paths:</text>
+      <text x="16" y="314" fill="#34D399">  - "src/components/**/*.tsx"</text>
+      <text x="16" y="336" fill="#7C818A">---</text>
+      <text x="16" y="360" fill="#D4D0C8"># Frontend Component Rules</text>
+      <text x="16" y="382" fill="#A8A49C">- Follow design system &amp; TypeScript prop types</text>
+    </g>
+  </g>
+</svg>

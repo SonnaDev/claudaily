@@ -500,6 +500,6 @@ Installing **Claude Code on Windows 11** is far simpler than many developers rea
 5. Install **Git for Windows** for optimal Bash tool compatibility.
 6. Navigate into a project directory and start coding!
 
-Now that your Windows environment is fully configured, continue your learning journey with our in-depth [Complete Claude Code Tutorial for Beginners](/tutorials/claude-code-tutorial-for-beginners), where we explore advanced prompts, multi-file refactoring, and session workflows.
+Now that your Windows environment is fully configured, continue your learning journey with our in-depth [Complete Claude Code Tutorial for Beginners](/tutorials/claude-code-tutorial-for-beginners), where we explore advanced prompts, multi-file refactoring, and session workflows—and learn how to standardize project conventions in our [How to Use CLAUDE.md in Claude Code](/tutorials/claude-code-claude-md-guide) guide.
 
 For additional documentation and updates, consult the [official Claude Code documentation](https://code.claude.com/docs/en/overview) and explore [Claudaily](/tutorials) for daily guides on Anthropic's AI ecosystem.

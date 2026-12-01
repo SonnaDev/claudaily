@@ -257,6 +257,8 @@ Claude Code will examine the empty directory and generate a starter `CLAUDE.md` 
 - Testing and build commands (e.g., "Preview with `npx serve .`").
 - Rules and constraints (e.g., "Do not use heavy external JavaScript frameworks; keep it pure vanilla JS").
 
+For a deeper dive into scopes, React and Next.js templates, and `.claude/rules/`, read our complete [How to Use CLAUDE.md in Claude Code](/tutorials/claude-code-claude-md-guide) guide.
+
 ### Step 3: Scaffold the Website with a Clear Initial Prompt
 
 Now, issue your first construction prompt. Be specific about your architectural expectations:
