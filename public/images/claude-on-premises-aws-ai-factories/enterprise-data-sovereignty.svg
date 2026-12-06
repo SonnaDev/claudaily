@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2232" />
+      <stop offset="100%" stop-color="#101724" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="460" rx="14" fill="url(#bg)" stroke="#202D42" stroke-width="1.5" />
+
+  <g transform="translate(45, 35)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="1.5">ENTERPRISE DATA SOVEREIGNTY &amp; REGULATED SECTORS</text>
+    <text x="0" y="52" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      Industries Exploring On-Premises Claude Deployments
+    </text>
+    <line x1="0" y1="72" x2="910" y2="72" stroke="#26354D" stroke-width="1" />
+  </g>
+
+  <g transform="translate(45, 130)">
+    <!-- Financial -->
+    <g filter="url(#shadow)">
+      <rect width="210" height="270" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#60CDFF" />
+      <text x="20" y="42" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Financial Services</text>
+      <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">• Internal doc analysis</tspan>
+        <tspan x="20" dy="22">• Risk management</tspan>
+        <tspan x="20" dy="22">• Financial reporting</tspan>
+      </text>
+      <rect x="20" y="190" width="170" height="54" rx="8" fill="#0C121C" />
+      <text x="105" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#60CDFF">Exploring: Akbank</text>
+      <text x="105" y="231" text-anchor="middle" font-size="10.5" fill="#788599">Local regulatory focus</text>
+    </g>
+
+    <!-- Legal -->
+    <g transform="translate(233, 0)" filter="url(#shadow)">
+      <rect width="210" height="270" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#E07A5F" />
+      <text x="20" y="42" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Legal Services</text>
+      <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">• Contract review</tspan>
+        <tspan x="20" dy="22">• Legal research</tspan>
+        <tspan x="20" dy="22">• Client confidentiality</tspan>
+      </text>
+      <rect x="20" y="190" width="170" height="54" rx="8" fill="#0C121C" />
+      <text x="105" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#E07A5F">Exploring: Forlex</text>
+      <text x="105" y="231" text-anchor="middle" font-size="10.5" fill="#788599">Confidential case files</text>
+    </g>
+
+    <!-- Energy & Industrial -->
+    <g transform="translate(466, 0)" filter="url(#shadow)">
+      <rect width="210" height="270" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#34D399" />
+      <text x="20" y="42" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Energy &amp; Industry</text>
+      <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">• Proprietary engineering</tspan>
+        <tspan x="20" dy="22">• Operational data</tspan>
+        <tspan x="20" dy="22">• Critical infrastructure</tspan>
+      </text>
+      <rect x="20" y="190" width="170" height="54" rx="8" fill="#0C121C" />
+      <text x="105" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#34D399">Exploring: Petrobras</text>
+      <text x="105" y="231" text-anchor="middle" font-size="10.5" fill="#788599">Digital sovereignty &amp; HPC</text>
+    </g>
+
+    <!-- Government -->
+    <g transform="translate(700, 0)" filter="url(#shadow)">
+      <rect width="210" height="270" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#A78BFA" />
+      <text x="20" y="42" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Government</text>
+      <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">• Strict data sovereignty</tspan>
+        <tspan x="20" dy="22">• Security compliance</tspan>
+        <tspan x="20" dy="22">• Approved environments</tspan>
+      </text>
+      <rect x="20" y="190" width="170" height="54" rx="8" fill="#0C121C" />
+      <text x="105" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#A78BFA">Dedicated Infra</text>
+      <text x="105" y="231" text-anchor="middle" font-size="10.5" fill="#788599">Governance required</text>
+    </g>
+  </g>
+</svg>

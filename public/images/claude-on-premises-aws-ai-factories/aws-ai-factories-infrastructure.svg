@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620" />
+      <stop offset="100%" stop-color="#0A0D14" />
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2232" />
+      <stop offset="100%" stop-color="#101724" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="500" rx="14" fill="url(#bg)" stroke="#202D42" stroke-width="1.5" />
+
+  <g transform="translate(45, 35)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#60CDFF" letter-spacing="1.5">AWS AI FACTORIES ARCHITECTURE</text>
+    <text x="0" y="52" font-family="'Fraunces', Georgia, serif" font-size="26" font-weight="700" fill="#FAF9F5">
+      How On-Premises Claude Infrastructure Works
+    </text>
+    <line x1="0" y1="72" x2="910" y2="72" stroke="#26354D" stroke-width="1" />
+  </g>
+
+  <g transform="translate(45, 130)">
+    <!-- Step 1 -->
+    <g filter="url(#shadow)">
+      <rect width="210" height="310" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#34D399" />
+      <text x="20" y="38" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#34D399">01. FACILITY</text>
+      <text x="20" y="68" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Customer Site</text>
+      <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">Customer provides</tspan>
+        <tspan x="20" dy="20">physical data center</tspan>
+        <tspan x="20" dy="20">space, electricity,</tspan>
+        <tspan x="20" dy="20">and cooling.</tspan>
+      </text>
+      <rect x="20" y="220" width="170" height="60" rx="8" fill="#0C121C" />
+      <text x="105" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" fill="#EDEBE6">Physical Control</text>
+      <text x="105" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" fill="#34D399">&amp; Data Residency</text>
+    </g>
+
+    <!-- Step 2 -->
+    <g transform="translate(233, 0)" filter="url(#shadow)">
+      <rect width="210" height="310" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#60CDFF" />
+      <text x="20" y="38" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#60CDFF">02. HARDWARE</text>
+      <text x="20" y="68" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">AWS AI Factory</text>
+      <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">AWS deploys and</tspan>
+        <tspan x="20" dy="20">operates dedicated</tspan>
+        <tspan x="20" dy="20">AWS Trainium &amp;</tspan>
+        <tspan x="20" dy="20">NVIDIA GPU racks.</tspan>
+      </text>
+      <rect x="20" y="220" width="170" height="60" rx="8" fill="#0C121C" />
+      <text x="105" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" fill="#EDEBE6">Managed by AWS</text>
+      <text x="105" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" fill="#60CDFF">Storage &amp; Networking</text>
+    </g>
+
+    <!-- Step 3 -->
+    <g transform="translate(466, 0)" filter="url(#shadow)">
+      <rect width="210" height="310" rx="12" fill="url(#card)" stroke="#B84A33" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#E07A5F" />
+      <text x="20" y="38" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E07A5F">03. MODELS</text>
+      <text x="20" y="68" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Amazon Bedrock</text>
+      <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">Claude Opus, Sonnet</tspan>
+        <tspan x="20" dy="20">&amp; Haiku accessed</tspan>
+        <tspan x="20" dy="20">via familiar Bedrock</tspan>
+        <tspan x="20" dy="20">APIs on-premises.</tspan>
+      </text>
+      <rect x="20" y="220" width="170" height="60" rx="8" fill="#0C121C" />
+      <text x="105" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" fill="#EDEBE6">Local Inference</text>
+      <text x="105" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" fill="#E07A5F">Fable varies by region</text>
+    </g>
+
+    <!-- Step 4 -->
+    <g transform="translate(700, 0)" filter="url(#shadow)">
+      <rect width="210" height="310" rx="12" fill="url(#card)" stroke="#263854" stroke-width="1.2" />
+      <rect width="210" height="5" rx="2" fill="#A78BFA" />
+      <text x="20" y="38" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#A78BFA">04. WORKLOADS</text>
+      <text x="20" y="68" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="700" fill="#FAF9F5">Enterprise Apps</text>
+      <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#9FB2C8">
+        <tspan x="20" dy="0">Connects to existing</tspan>
+        <tspan x="20" dy="20">AWS pipelines, Claude</tspan>
+        <tspan x="20" dy="20">Code, and Claude</tspan>
+        <tspan x="20" dy="20">Cowork.</tspan>
+      </text>
+      <rect x="20" y="220" width="170" height="60" rx="8" fill="#0C121C" />
+      <text x="105" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" fill="#EDEBE6">Approved Geographies</text>
+      <text x="105" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11" fill="#A78BFA">Not Open-Weight</text>
+    </g>
+  </g>
+</svg>
