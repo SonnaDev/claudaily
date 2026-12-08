@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://www.claudaily.com',
+  trailingSlash: 'never',
   output: 'static',
   integrations: [
     tailwind({

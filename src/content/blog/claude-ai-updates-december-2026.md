@@ -1,10 +1,10 @@
 ---
 title: "Claude AI Latest Updates: 7 Biggest New Features and Developments in December 2026"
-seoTitle: "Claude AI Updates December 2026: 7 Biggest New Features"
-description: "Discover the latest Claude AI updates for December 2026, including Apple Watch, Computer Use, Projects, Artifacts and new Claude models."
+seoTitle: "Anthropic & Claude AI Updates (December 2026): Latest News"
+description: "All official Anthropic and Claude AI announcements in December 2026: RSP updates, OpenAI cryptography statement, new features, and model release status."
 image: "/images/claude-ai-updates-december-2026/featured-claude-ai-updates-december-2026.webp"
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 category: "news"
 tags: ["anthropic", "claude-ai", "claude-updates", "ai-news", "claude-features", "claude-code"]
 sources:
@@ -29,7 +29,9 @@ These updates reflect a broader shift in how people use AI. Instead of simply as
 
 Which features are already generally available, which remain in beta, and which require specialized verification? In this report, we break down seven key Claude developments announced in November and December 2026, verify their availability status against official Anthropic documentation, and explain why they matter.
 
-*Last updated: December 2, 2026*
+*Last updated: December 8, 2026*
+
+> **December 2–5, 2026 Update:** No new Claude model has launched in December 2026 so far (the latest models remain **Claude Fable 5.2** and **Claude Mythos 5.2**, released Nov 9). Early December announcements from [Anthropic News](https://www.anthropic.com/news) include a **Dec 5** joint statement with OpenAI on post-quantum cryptography, **Dec 4** analyses on 2026 US midterm usage and scaling laws, and **Dec 2** Responsible Scaling Policy (RSP) updates.
 
 ---
 

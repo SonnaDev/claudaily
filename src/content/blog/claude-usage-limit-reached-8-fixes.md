@@ -1,8 +1,8 @@
 ---
-title: "Claude Usage Limit Reached: 8 Fixes That Work"
-description: "Hit Claude's usage limit? Learn what each message means, when your limit resets, and 8 ways to keep working and use less, in Claude and Claude Code."
+title: "Claude Usage Limit Reached? 8 Fixes (+ Monthly Spend Limit Set to 0)"
+description: "Hit a Claude usage limit or 'monthly spend limit is set to 0' error? Learn how 5-hour session windows, weekly caps, and usage credits work—plus 8 fixes."
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-08
 category: "tutorial"
 difficulty: "Beginner"
 estimatedTime: "8 mins"
@@ -31,6 +31,12 @@ If you see a "Claude usage limit reached" message, you have used up your plan's 
 1. **Read the message:** It names the specific limit you hit and usually displays when it resets.
 2. **Open Settings > Usage:** In the Claude web interface, navigate to Settings > Usage to inspect your current session status, remaining time, and your next weekly reset schedule.
 3. **Choose your immediate path:** Wait for the reset, enable pay-as-you-go usage credits (paid plans), or upgrade your plan. An upgrade applies its higher allowances immediately, according to Anthropic.
+
+### Common Error Messages Explained
+
+- **"Your monthly spend limit is set to 0"**: Your included plan quota is exhausted and **usage credits** (pay-as-you-go overages) are disabled or capped at `$0`. Go to **Settings > Billing** (or **Usage**), enable **Usage Credits**, and set a monthly spend limit above `0` to continue.
+- **"Org spend limit reached" / "Your usage allocation has been disabled by your admin"**: Your organization administrator has set a hard monthly cap or disabled overages in the Claude Console. Only an admin can raise this limit.
+- **"A session-limit reset isn't available right now"**: You tried to use `/limit-reset` (or a manual reset) when no promotional or granted reset is active on your account. You will need to wait for your 5-hour rolling window to clear.
 
 ---
 
